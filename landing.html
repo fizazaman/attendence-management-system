@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attendance Management System</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* NAVBAR */
+    nav {
+      background-color: #1B2A4A;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav .logo {
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: #ccc;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    /* HERO */
+    .hero {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #1B2A4A, #2d4275);
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 20px;
+      letter-spacing: 1px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #ccd6f6;
+      max-width: 600px;
+      line-height: 1.7;
+      margin-bottom: 40px;
+    }
+
+    .hero button {
+      padding: 14px 40px;
+      background-color: white;
+      color: #1B2A4A;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .hero button:hover {
+      background-color: #ccd6f6;
+    }
+
+    /* FEATURES */
+    .features {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 50px 40px;
+      background: white;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: #f9f9f9;
+      border-radius: 8px;
+      padding: 30px;
+      width: 220px;
+      text-align: center;
+      border-top: 4px solid #1B2A4A;
+    }
+
+    .card h3 {
+      color: #1B2A4A;
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+
+    .card p {
+      color: #666;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .icon {
+      font-size: 30px;
+      margin-bottom: 15px;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #1B2A4A;
+      color: #ccc;
+      text-align: center;
+      padding: 15px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">AttendanceMS</div>
+    <a href="index.html">Go to System →</a>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>Student Attendance Management System</h1>
+    <p>A simple and efficient way to track, manage and monitor student attendance records in one place.</p>
+    <button onclick="window.location.href='index.html'">Get Started</button>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="features">
+    <div class="card">
+      <div class="icon">📋</div>
+      <h3>Add Records</h3>
+      <p>Quickly add student attendance with name, ID and status.</p>
+    </div>
+    <div class="card">
+      <div class="icon">✏️</div>
+      <h3>Edit Anytime</h3>
+      <p>Update existing records instantly without any hassle.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🔍</div>
+      <h3>Search Fast</h3>
+      <p>Find any student record by name or ID in seconds.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🗑️</div>
+      <h3>Delete Records</h3>
+      <p>Remove outdated or incorrect entries with one click.</p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Student Attendance Management System | Developed by Fiza Zaman Khan</p>
+  </footer>
+
+</body>
+</html>
